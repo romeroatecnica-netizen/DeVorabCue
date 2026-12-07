@@ -1,0 +1,6 @@
+{
+  "name": "DeVorabCue — Vorabpauschale & Verrechnungskonto Calculator",
+  "description": "100% client-side Vorabpauschale (Basiszins, Basisertrag, Teilfreistellung, Freistellungsauftrag & Verrechnungskonto Cash Buffer) simulator for accumulating ETFs in Germany.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
