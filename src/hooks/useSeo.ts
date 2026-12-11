@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import {
-  CANONICAL_ORIGIN,
+  CANONICAL_BASE_URL,
   getCanonicalUrlForLang,
   LANG_LABELS,
   LangCode,
@@ -50,7 +50,7 @@ export function useSeo(lang: LangCode, t: TranslationBundle) {
     upsertMeta('name', 'twitter:description', t.seo.description);
 
     upsertLink('canonical', canonicalUrl);
-    upsertLink('alternate', `${CANONICAL_ORIGIN}/`, 'x-default');
+    upsertLink('alternate', CANONICAL_BASE_URL, 'x-default');
     for (const code of SUPPORTED_LANGS) {
       upsertLink('alternate', getCanonicalUrlForLang(code), code);
     }
@@ -63,6 +63,7 @@ export function useSeo(lang: LangCode, t: TranslationBundle) {
           '@id': `${canonicalUrl}#app`,
           name: t.seo.title,
           url: canonicalUrl,
+          mainEntityOfPage: canonicalUrl,
           inLanguage: lang,
           applicationCategory: 'FinanceApplication',
           operatingSystem: 'All',

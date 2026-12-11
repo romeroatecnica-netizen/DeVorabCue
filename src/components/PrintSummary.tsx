@@ -1,5 +1,5 @@
 import React from 'react';
-import { CANONICAL_ORIGIN, LangCode } from '../config/seo';
+import { CANONICAL_BASE_URL, LangCode } from '../config/seo';
 import { TranslationBundle } from '../i18n/translations';
 import { formatCurrency, formatPercent } from '../utils/formatters';
 import { SimulationOutput, TaxSettings } from '../utils/vorabEngine';
@@ -33,7 +33,7 @@ export const PrintSummary: React.FC<PrintSummaryProps> = ({
           <div>
             {t.print.generatedOn}: {today}
           </div>
-          <div>{CANONICAL_ORIGIN}</div>
+          <div>{CANONICAL_BASE_URL}</div>
         </div>
       </div>
 

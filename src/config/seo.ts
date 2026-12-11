@@ -1,4 +1,4 @@
-export const CANONICAL_ORIGIN = 'https://devorabcue.bastelar.com';
+export const CANONICAL_BASE_URL = 'https://bastelar.com/de/vorabpauschale/';
 
 export const SUPPORTED_LANGS = [
   'de',
@@ -32,7 +32,7 @@ export const LANG_LABELS: Record<LangCode, { native: string; code: string; dir: 
 
 export function getCanonicalUrlForLang(lang: LangCode): string {
   if (lang === DEFAULT_LANG) {
-    return `${CANONICAL_ORIGIN}/`;
+    return CANONICAL_BASE_URL;
   }
-  return `${CANONICAL_ORIGIN}/?lang=${lang}`;
+  return `${CANONICAL_BASE_URL}?lang=${lang}`;
 }
