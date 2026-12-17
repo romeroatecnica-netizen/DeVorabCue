@@ -1,4 +1,4 @@
-export const CANONICAL_BASE_URL = 'https://bastelar.com/de/vorabpauschale/';
+export const CANONICAL_BASE_URL = 'https://bastelar.com/de/devorabcue/';
 
 export const SUPPORTED_LANGS = [
   'de',
